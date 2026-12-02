@@ -27,7 +27,7 @@ Created the project layout, six rule files, `CLAUDE.md`, four app modules, tests
 | k | Replaced `httpx` with `httpx2` for tests | ACCEPTED | Removes the Starlette 1.10 deprecation warning; `-W error::DeprecationWarning` is now set in `pyproject.toml` | `requirements-dev.txt`, `pyproject.toml` | Clean-venv runs on 3.11-3.14 |
 | l | Pinned exact dependency versions; split runtime and dev requirements | ACCEPTED | Reproducibility | `requirements*.txt` | Clean installs |
 | m | Ruff autofix replaced `timezone.utc` with `UTC` and `(str, Enum)` with `StrEnum` (the latter flagged "unsafe" by Ruff) | ACCEPTED | Both exist in Python 3.11+; JSON output is unchanged | `models.py`, `service.py` | Tests pass on 3.11-3.14 |
-| n | Added CI workflow, `.gitignore`, traceability doc, coverage | ACCEPTED | Requested | `.github/`, `.gitignore`, `docs/*` | YAML parse; CI result recorded in README after publication |
+| n | Added CI workflow, `.gitignore`, traceability doc, coverage | ACCEPTED | Requested | `.github/`, `.gitignore`, `docs/*` | YAML parse; CI run 46828737568: all four Python jobs succeeded |
 | o | Did not add a license | – | Candidate has not approved a license choice | – | – |
 
 ## Work still requiring candidate review

@@ -3,7 +3,7 @@
 All numbers come from runs executed on 2026-12-02.
 
 ## Environment
-macOS (Darwin 24.6.0) for local runs; GitHub Actions results are in the README badge / Actions tab.
+macOS (Darwin 24.6.0) for local runs. GitHub Actions (ubuntu-latest), run 46828737568 on commit def4499: Python 3.11, 3.12, 3.13 and 3.14 jobs all succeeded (ruff check, ruff format --check, pytest with coverage).
 
 Dependencies (pinned in `requirements.txt` / `requirements-dev.txt`): fastapi 0.165.0, uvicorn 0.55.0, httpx2 2.17.0, pytest 9.2.0, pytest-cov 7.1.0, ruff 0.17.6 (pydantic 2.14.4 and starlette 1.10.0 are pulled in transitively by FastAPI).
 
